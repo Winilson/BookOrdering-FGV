@@ -1,0 +1,8 @@
+{
+  "//": "Ordered list of criteria. The first is the primary key; the rest break ties.",
+  "//2": "Change ordering behaviour here WITHOUT touching any code.",
+  "criteria": [
+    { "attribute": "Title", "direction": "Ascending" },
+    { "attribute": "AuthorName", "direction": "Ascending" }
+  ]
+}

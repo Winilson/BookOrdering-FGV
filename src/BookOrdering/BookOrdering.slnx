@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BookOrdering.ConsoleApp/BookOrdering.ConsoleApp.csproj" />
+  <Project Path="../Tests/Tests.csproj" />
+  <Project Path="BookOrdering/BookOrdering.csproj" />
+</Solution>
